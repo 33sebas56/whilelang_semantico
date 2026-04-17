@@ -1,0 +1,1 @@
+Error Semántico: El operador '<' solo se puede usar entre enteros.

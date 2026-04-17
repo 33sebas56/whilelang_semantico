@@ -1,0 +1,33 @@
+=== caso01_declaraciones_validas.wl ===
+Análisis sintáctico completado sin errores.
+Análisis semántico completado sin errores.
+
+=== caso02_tipo_incorrecto.wl ===
+Error Semántico: No se puede asignar tipo 'string' a la variable 'x' de tipo 'int'.
+
+=== caso03_no_declarada.wl ===
+Error Semántico: La variable 'y' a la que se intenta asignar no ha sido declarada.
+
+=== caso04_redeclaracion.wl ===
+Error Semántico: La variable 'x' ya ha sido declarada en este ámbito.
+
+=== caso05_if_condicion_string.wl ===
+Error Semántico: La condición del if debe ser de tipo 'int'.
+
+=== caso06_while_strings_comparacion.wl ===
+Error Semántico: El operador '<' solo se puede usar entre enteros.
+
+=== caso07_if_else_scopes_independientes.wl ===
+Análisis sintáctico completado sin errores.
+Análisis semántico completado sin errores.
+
+=== caso08_while_if_scopes_anidados.wl ===
+Análisis sintáctico completado sin errores.
+Análisis semántico completado sin errores.
+
+=== caso09_continue_break.wl ===
+Análisis sintáctico completado sin errores.
+Análisis semántico completado sin errores.
+
+=== caso10_aritmetica_strings.wl ===
+Error Semántico: El operador '*' solo se puede usar entre enteros.

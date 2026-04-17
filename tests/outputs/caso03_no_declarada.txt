@@ -1,0 +1,1 @@
+Error Semántico: La variable 'y' a la que se intenta asignar no ha sido declarada.

@@ -1,0 +1,2 @@
+Análisis sintáctico completado sin errores.
+Análisis semántico completado sin errores.

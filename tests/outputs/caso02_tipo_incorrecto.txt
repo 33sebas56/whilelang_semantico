@@ -1,0 +1,1 @@
+Error Semántico: No se puede asignar tipo 'string' a la variable 'x' de tipo 'int'.

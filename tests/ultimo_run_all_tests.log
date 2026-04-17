@@ -1,0 +1,12 @@
+caso01_declaraciones_validas.wl: listo
+caso02_tipo_incorrecto.wl: listo
+caso03_no_declarada.wl: listo
+caso04_redeclaracion.wl: listo
+caso05_if_condicion_string.wl: listo
+caso06_while_strings_comparacion.wl: listo
+caso07_if_else_scopes_independientes.wl: listo
+caso08_while_if_scopes_anidados.wl: listo
+caso09_continue_break.wl: listo
+caso10_aritmetica_strings.wl: listo
+
+Se generó tests/salidas_reales.txt y los archivos individuales en tests/outputs/.

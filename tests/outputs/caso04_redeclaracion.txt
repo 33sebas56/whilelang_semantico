@@ -1,0 +1,1 @@
+Error Semántico: La variable 'x' ya ha sido declarada en este ámbito.
